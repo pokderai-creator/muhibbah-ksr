@@ -1,15 +1,14 @@
 
 {
-  "name": "MUHIBBAH KSR - Tunggakan",
+  "name": "MUHIBBAH KSR",
   "short_name": "MUHIBBAH KSR",
   "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
+  "display": "browser",
   "background_color": "#ffffff",
   "theme_color": "#006400",
   "icons": [
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
