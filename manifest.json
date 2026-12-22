@@ -1,14 +1,15 @@
 
 {
-  "name": "MUHIBBAH KSR",
+  "name": "MUHIBBAH KSR - Tunggakan",
   "short_name": "MUHIBBAH KSR",
-  "start_url": "./",
-  "display": "browser",
+  "start_url": "https://pokderai-creator.github.io/muhibbah-ksr/",
+  "scope": "https://pokderai-creator.github.io/muhibbah-ksr/",
+  "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#006400",
   "icons": [
     {
-      "src": "./icon-512.png",
+      "src": "https://pokderai-creator.github.io/muhibbah-ksr/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
