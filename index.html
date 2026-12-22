@@ -5,38 +5,39 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>MUHIBBAH KSR - Tunggakan</title>
+  <title>MUHIBBAH KSR</title>
 
-  <!-- Tetapan warna aplikasi -->
   <meta name="theme-color" content="#006400">
-
-  <!-- Tetapan iPhone -->
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="MUHIBBAH KSR">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
-  <!-- Ikon aplikasi -->
-  <link rel="icon" type="image/png"
-        sizes="512x512" href="./icon-512.png">
-
-  <link rel="apple-touch-icon"
-        sizes="512x512" href="./icon-512.png">
-
-  <!-- Manifest Android -->
+  <link rel="icon" type="image/png" href="./icon-512.png">
+  <link rel="apple-touch-icon" href="./icon-512.png">
   <link rel="manifest" href="./manifest.json">
-
 </head>
 
-<body>
+<body style="font-family:Arial;text-align:center;padding:30px;">
 
-  <p style="text-align:center; font-family:Arial;">
-    Membuka Sistem MUHIBBAH KSR...
-  </p>
+  <img src="./icon-512.png"
+       width="150"
+       height="150"
+       style="border-radius:25px;">
+
+  <h2>MUHIBBAH KSR</h2>
+  <p>Sistem Pengurusan Tunggakan</p>
+  <p>Sila tambah aplikasi ini ke Home Screen telefon anda.</p>
 
   <script>
-    window.location.replace(
-      "https://script.google.com/macros/s/AKfycbzCs3cPwjn8bINI7jhzr9Fb5eY4ldhGwGS96l4vkFYIbVfSb_ucyqa8zVMxogANfBL0/exec?page=tunggakan"
-    );
+    const dibukaSebagaiAplikasi =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true;
+
+    if (dibukaSebagaiAplikasi) {
+      window.location.replace(
+        "https://script.google.com/macros/s/AKfycbzCs3cPwjn8bINI7jhzr9Fb5eY4ldhGwGS96l4vkFYIbVfSb_ucyqa8zVMxogANfBL0/exec?page=tunggakan"
+      );
+    }
   </script>
 
 </body>
